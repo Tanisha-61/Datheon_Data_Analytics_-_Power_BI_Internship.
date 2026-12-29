@@ -72,7 +72,7 @@ Computer Science Engineering Student | Data Science Enthusiast
 
 Interested in Data Analytics, Business Intelligence, and Machine Learning.
 
-🔗 **GitHub:** [Visit My Profile](https://github.com/your-username)
+🔗 **GitHub:** [Visit My Profile](https://github.com/Tanisha-61)
 
 ---
 
